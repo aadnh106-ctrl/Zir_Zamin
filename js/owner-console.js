@@ -115,6 +115,7 @@
     const r = await fetch(path, {
       method: method || 'GET', headers,
       body: body ? JSON.stringify(body) : undefined,
+      credentials: 'include',
       cache: 'no-store'
     });
     let j = {};
