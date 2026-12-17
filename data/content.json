@@ -1,0 +1,11 @@
+{
+  "banner": {
+    "enabled": false,
+    "title": "",
+    "text": "",
+    "cta": "",
+    "href": "#home",
+    "tone": "blue"
+  },
+  "news": []
+}

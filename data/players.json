@@ -1,0 +1,401 @@
+[
+  {
+    "id": "2fc821860a514b2ac3",
+    "username": "king_adineh",
+    "salt": "c5847ca124f99dabefc4562bc9ec52df",
+    "passwordHash": "16c519f149a34c4cdc47bfac69b30fc14990b97571b191adb13d0f85f147e5fb1b02c5b269b84033b28fcd8b8c97991544e11bc7bf0d7b98a7c0e9ce22d19747",
+    "role": "player",
+    "clanId": "52109aa2b27691fd69",
+    "trophies": 10000000000000,
+    "wins": 1111111111111,
+    "warScore": 111111111111,
+    "banned": false,
+    "bannedAt": null,
+    "createdAt": 1797320857625,
+    "updatedAt": 1797414059328,
+    "lastSeen": 1797413988322,
+    "game": {
+      "version": 3,
+      "createdAt": 1797321620574,
+      "profile": {
+        "name": "king_adineh",
+        "character": "ali",
+        "level": 2,
+        "xp": 182,
+        "coins": 179987848
+      },
+      "ownedPortraits": [
+        "karimi",
+        "moein",
+        "norozi",
+        "parsa",
+        "heidari",
+        "ghasem",
+        "ali"
+      ],
+      "settings": {
+        "master": 75,
+        "music": 55,
+        "sfx": 80,
+        "muted": false,
+        "shake": true,
+        "hints": true,
+        "quality": "high",
+        "reduceFx": false,
+        "mobileControls": true,
+        "difficulty": "normal",
+        "objective": true,
+        "hotbar": true
+      },
+      "story": {
+        "completed": [
+          1
+        ],
+        "current": 2,
+        "seenIntros": [
+          1,
+          2
+        ],
+        "seenOutros": [
+          1
+        ]
+      },
+      "inventory": [
+        {
+          "id": "relic_badge",
+          "qty": 2
+        },
+        {
+          "id": "relic_tape",
+          "qty": 3
+        },
+        {
+          "id": "relic_key",
+          "qty": 3
+        },
+        {
+          "id": "stone",
+          "qty": 8
+        },
+        {
+          "id": "battery",
+          "qty": 13
+        },
+        {
+          "id": "medkit",
+          "qty": 13
+        },
+        {
+          "id": "flare",
+          "qty": 11
+        },
+        {
+          "id": "map_scrap",
+          "qty": 20
+        },
+        {
+          "id": "energy_drink",
+          "qty": 19
+        }
+      ],
+      "capacity": 24,
+      "equipped": {
+        "light": null,
+        "boots": null,
+        "charm": null
+      },
+      "abilities": {
+        "breath": 3,
+        "softstep": 3,
+        "nighteye": 0,
+        "batterysaver": 3,
+        "luck": 0
+      },
+      "chests": {
+        "common": 2,
+        "rare": 0,
+        "epic": 0,
+        "legendary": 0,
+        "secret": 0
+      },
+      "chestHistory": [
+        {
+          "type": "common",
+          "date": 1797413911527,
+          "coins": 50,
+          "xp": 20,
+          "items": [
+            "stone"
+          ]
+        }
+      ],
+      "daily": {
+        "date": "2026-12-16",
+        "missions": [
+          {
+            "id": "nohit",
+            "progress": 1,
+            "claimed": false
+          },
+          {
+            "id": "item",
+            "progress": 3,
+            "claimed": false
+          },
+          {
+            "id": "chest",
+            "progress": 1,
+            "claimed": false
+          }
+        ]
+      },
+      "achievements": [
+        "stones",
+        "deaths",
+        "collector",
+        "first_step"
+      ],
+      "stats": {
+        "runs": 5,
+        "wins": 1,
+        "deaths": 3,
+        "chestsOpened": 1,
+        "fusesFound": 5,
+        "notesFound": 4,
+        "playTime": 993.3333333333863,
+        "bestSurvival": 0,
+        "bestChallenge": 0,
+        "coinsEarned": 828,
+        "itemsFound": 120,
+        "stonesThrown": 14,
+        "noSprintRuns": 0,
+        "nightmareWins": 0,
+        "secretsFound": 0
+      },
+      "lastRun": {
+        "v": 1,
+        "mode": "story",
+        "chapterId": 2,
+        "seed": 846058409,
+        "savedAt": 1797414058015,
+        "player": {
+          "x": 117.17122856313716,
+          "y": 1524.756178624633,
+          "angle": -1.2851963267948945,
+          "aim": -1.2851963267948945
+        },
+        "battery": 84.1286072320035,
+        "sanity": 100,
+        "stamina": 100,
+        "fusesHeld": 0,
+        "notesRead": 0,
+        "powerOn": false,
+        "playTime": 15.266666666667005,
+        "reportedTime": 0,
+        "stones": 0,
+        "coinsRun": 0,
+        "usedSprint": false,
+        "explored": "000000000000000000000000000000000000000000001011111110101111111111101110111111111011100111111111111111111111111111111111111111110011111111101010111011101010111011101111101000111111110101000101110100010000010111111100111111111111101110111011111111101011111010001101111110000101011110000100010100000001001110111111111110111111111010111111111110100111111111110100011111110111010111010101010011111111111011111111111011101011111011101001110011111100000100000101010101110001010100111111101011111011101011111110111011101010011101111100000100010101000001010101000111001111111111111111101110111011111011101111100111111111100011110001110101010100000101110011111111111011111111111111101110101110111001111111111001111111111111000001010100010100111111101110111110111111111111101110111110011011010001010101011111110101000100010001001111101110111010111111111011101110111011100111010101000001000000010100000100010100010011101011111111111111101011111010111111101001100111111111000100010100000101000001010000111010101111111111101111111010111110111110011101110111110000010001000001000001010001001110101010101011111011101110111011111110100111111111000111000000000101010001111111010011111111111110111110111110111011111111111001111111010100001001010100010001001111110100111111101110111111101110111110101111111110001111011101010000010100010001010101010111001111111111111011111011111110111110111110100000000000000000000000000000000000000000000",
+        "itemsTaken": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "chestsTaken": [
+          0,
+          0
+        ],
+        "trapsArmed": [
+          1,
+          1,
+          1
+        ],
+        "lockersLooted": [
+          0,
+          0
+        ],
+        "secretDoorOpen": false,
+        "secretFound": false,
+        "checkpointUsed": false,
+        "entities": [
+          {
+            "x": 1691.3898666666682,
+            "y": 360,
+            "face": 3.141592653589793,
+            "state": "wander",
+            "variant": 0,
+            "kind": "moalem"
+          },
+          {
+            "x": 1910.7034154666653,
+            "y": 840,
+            "face": 0,
+            "state": "wander",
+            "variant": 1,
+            "kind": "modir"
+          }
+        ]
+      },
+      "seenIntro": true,
+      "totalCoinsSpent": 4680
+    }
+  },
+  {
+    "id": "8f836b6e480b9cb67d",
+    "username": "babaie",
+    "salt": "cbe6f4e7739de84ed50de4cb14b06923",
+    "passwordHash": "488061dcbb8ec7cb1e67e01b77fbbeb170cef8cb4952ab331fe307b6d2716c9c44d8abf80e7687333c84d073d83379a262dc9aecb2eb14f94e8136347b1a1050",
+    "role": "player",
+    "clanId": null,
+    "trophies": 0,
+    "wins": 0,
+    "warScore": 0,
+    "banned": false,
+    "bannedAt": null,
+    "createdAt": 1797321546992,
+    "updatedAt": 1797321546992,
+    "lastSeen": 1797321546992,
+    "game": {
+      "version": 3,
+      "profile": {
+        "name": "babaie",
+        "character": "karimi",
+        "level": 1,
+        "xp": 0,
+        "coins": 180
+      },
+      "ownedPortraits": [
+        "karimi"
+      ],
+      "stats": {
+        "runs": 0,
+        "wins": 0,
+        "deaths": 0,
+        "chestsOpened": 0,
+        "fusesFound": 0,
+        "notesFound": 0,
+        "playTime": 0,
+        "bestSurvival": 0,
+        "bestChallenge": 0,
+        "coinsEarned": 0,
+        "itemsFound": 0,
+        "stonesThrown": 0,
+        "noSprintRuns": 0,
+        "nightmareWins": 0,
+        "secretsFound": 0
+      }
+    }
+  },
+  {
+    "id": "8ba5780cd42452baa1",
+    "username": "parsa",
+    "salt": "e8e96eb68abc8025366ab36dacfe537c",
+    "passwordHash": "2a7dcb9c09a18f482c6d7631e9ac58acca8f89fa17f5bc16e036d93d4a7232a3b6e15d926d4c16b4ee41abbfecdeb44acfc82f17efc24da652aafe284a0a430b",
+    "role": "player",
+    "clanId": null,
+    "trophies": 0,
+    "wins": 0,
+    "warScore": 0,
+    "banned": false,
+    "bannedAt": null,
+    "createdAt": 1797321572341,
+    "updatedAt": 1797321572341,
+    "lastSeen": 1797321572341,
+    "game": {
+      "version": 3,
+      "profile": {
+        "name": "parsa",
+        "character": "karimi",
+        "level": 1,
+        "xp": 0,
+        "coins": 180
+      },
+      "ownedPortraits": [
+        "karimi"
+      ],
+      "stats": {
+        "runs": 0,
+        "wins": 0,
+        "deaths": 0,
+        "chestsOpened": 0,
+        "fusesFound": 0,
+        "notesFound": 0,
+        "playTime": 0,
+        "bestSurvival": 0,
+        "bestChallenge": 0,
+        "coinsEarned": 0,
+        "itemsFound": 0,
+        "stonesThrown": 0,
+        "noSprintRuns": 0,
+        "nightmareWins": 0,
+        "secretsFound": 0
+      }
+    }
+  },
+  {
+    "id": "601a63b9ba64ffc02f",
+    "username": "ali_donbeeeh",
+    "salt": "5cd92fb636c7b4366c7a8ffa663aa3de",
+    "passwordHash": "42bb8e9d35b8ab8d4da3f8a3cc9d04e0ac95078fece5152d407ce436caf15dfb8e942fdba7be97453902bea79c14fdbaa1a4ae02203dc2b0685bbfe55b01fa15",
+    "role": "player",
+    "clanId": null,
+    "trophies": 0,
+    "wins": 0,
+    "warScore": 0,
+    "banned": false,
+    "bannedAt": null,
+    "createdAt": 1797412335362,
+    "updatedAt": 1797412335362,
+    "lastSeen": 1797412335362,
+    "game": {
+      "version": 3,
+      "profile": {
+        "name": "ali_donbeeeh",
+        "character": "karimi",
+        "level": 1,
+        "xp": 0,
+        "coins": 1838
+      },
+      "ownedPortraits": [
+        "karimi"
+      ],
+      "stats": {
+        "runs": 0,
+        "wins": 0,
+        "deaths": 0,
+        "chestsOpened": 0,
+        "fusesFound": 0,
+        "notesFound": 0,
+        "playTime": 0,
+        "bestSurvival": 0,
+        "bestChallenge": 0,
+        "coinsEarned": 0,
+        "itemsFound": 0,
+        "stonesThrown": 0,
+        "noSprintRuns": 0,
+        "nightmareWins": 0,
+        "secretsFound": 0
+      }
+    }
+  }
+]
