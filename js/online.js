@@ -880,10 +880,18 @@
       const off = $('offlineBtn');
       if (off) off.hidden = true;
     } catch (e) {
+      // No backend available (e.g. static deploy on Vercel) — run in offline mode.
       available = false;
       me = null;
       const off = $('offlineBtn');
       if (off) off.hidden = false;
+      showGate(false);
+      document.body.classList.toggle('owner-account', false);
+      document.body.classList.toggle('owner-mode', false);
+      const dot = $('onlineDot');
+      if (dot) dot.className = 'online-dot off';
+      addTopButton();
+      return;
     }
     if (!isOwner()) showGate(!me);
     document.body.classList.toggle('owner-account', isOwner());
